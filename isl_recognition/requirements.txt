@@ -1,0 +1,23 @@
+# ISL Recognition System — pinned dependencies
+# Install with: pip install -r requirements.txt
+
+# Core GUI and imaging
+Pillow==10.4.0
+opencv-python==4.10.0.84
+
+# Hand detection
+mediapipe==0.10.14
+
+# Deep learning
+tensorflow==2.16.2
+
+# Data processing and ML utilities
+numpy==1.26.4
+scikit-learn==1.5.2
+
+# Plotting
+matplotlib==3.9.2
+seaborn==0.13.2
+
+# Code quality (development)
+flake8==7.1.1
