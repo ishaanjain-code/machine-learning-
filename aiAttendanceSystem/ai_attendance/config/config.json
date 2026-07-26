@@ -1,0 +1,15 @@
+{
+  "password_hash": "",
+  "start_time": "08:00",
+  "end_time": "17:00",
+  "auto_schedule_enabled": false,
+  "camera_index": 0,
+  "recognition_tolerance": 0.5,
+  "cooldown_seconds": 30,
+  "export_dir": "exports",
+  "roster_path": "roster/roster.csv",
+  "log_level": "INFO",
+  "frame_width": 1280,
+  "frame_height": 720,
+  "detection_confidence": 0.7
+}

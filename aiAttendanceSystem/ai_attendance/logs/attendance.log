@@ -1,0 +1,15 @@
+2026-06-28 14:08:38 [DEBUG   ] src.core.config_manager — Configuration loaded from C:\Users\ishaa\OneDrive\Desktop\aiAttendanceSystem\ai_attendance\config\config.json
+2026-06-28 14:08:38 [INFO    ] src.core.face_recognizer — Downloading deploy.prototxt …
+2026-06-28 14:08:39 [INFO    ] src.core.face_recognizer — Downloaded C:\Users\ishaa\OneDrive\Desktop\aiAttendanceSystem\ai_attendance\models\deploy.prototxt
+2026-06-28 14:08:39 [INFO    ] src.core.face_recognizer — Downloading res10_300x300_ssd_iter_140000.caffemodel …
+2026-06-28 14:08:44 [INFO    ] src.core.face_recognizer — Downloaded C:\Users\ishaa\OneDrive\Desktop\aiAttendanceSystem\ai_attendance\models\res10_300x300_ssd_iter_140000.caffemodel
+2026-06-28 14:08:44 [INFO    ] src.core.face_recognizer — DNN face detector loaded.
+2026-06-28 14:08:44 [WARNING ] src.core.face_trainer — Encodings file not found: C:\Users\ishaa\OneDrive\Desktop\aiAttendanceSystem\ai_attendance\models\encodings.pkl — run training first.
+2026-06-28 14:08:44 [WARNING ] src.core.attendance_manager — Roster file not found: roster\roster.csv
+2026-06-28 14:08:44 [INFO    ] apscheduler.scheduler — Scheduler started
+2026-06-28 14:08:44 [DEBUG   ] apscheduler.scheduler — Looking for jobs to run
+2026-06-28 14:08:44 [INFO    ] src.core.scheduler — Attendance scheduler started.
+2026-06-28 14:08:44 [DEBUG   ] apscheduler.scheduler — No jobs; waiting until a job is added
+2026-06-28 14:08:44 [INFO    ] src.core.scheduler — Auto-schedule disabled.
+2026-06-28 14:08:44 [INFO    ] src.ui.main_window — MainWindow initialised.
+2026-06-28 14:08:53 [INFO    ] src.ui.camera_widget — Camera opened: index=0, 1280x720
